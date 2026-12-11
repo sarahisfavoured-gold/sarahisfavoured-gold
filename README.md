@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Sarah 👋
 
-<!--
-**sarahisfavoured-gold/sarahisfavoured-gold** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Product Manager | MSc IoT & Data Science, University of Salford | Manchester, UK**
 
-Here are some ideas to get you started:
+I build products that put people first, especially in health and education. I combine product management experience with hands-on data and IoT skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 What I've worked on
+- **BloodLink** – leading a digital platform that connects blood donors with hospitals, including an offline feature that increased sign-ups
+- **AI night-time activity monitor** – an IoT system for supported living that alerts staff while protecting residents' privacy (84% model accuracy)
+- **Clinical trials analysis** – processed and analysed 572,000+ records with PySpark and Spark SQL
+
+### 🛠️ Skills
+Product management · User research · Agile · Python · SQL · PySpark · Power BI · Machine learning · IoT (Arduino, MQTT)
+
+### 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/sarah-udofia-b2399a3a8) · sarahisfavoured@gmail.com
